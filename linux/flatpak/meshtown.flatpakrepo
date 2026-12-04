@@ -1,0 +1,7 @@
+[Flatpak Repo]
+Title=Mesh Town
+Url=https://mesh-town.github.io/meshtown-dist/linux/flatpak/repo/
+Homepage=https://github.com/mesh-town/meshtown
+Icon=https://mesh-town.github.io/meshtown-dist/linux/meshtown.svg
+DefaultBranch=stable
+GPGKey=mDMEatxBkRYJKwYBBAHaRw8BAQdA/zUacHdiuyixR7tAA0u++wNUXBuRbkGXUNupsDpzoIm0OE1lc2ggVG93biA8MzQwNjYzMDI3K21lc2gtdG93bkB1c2Vycy5ub3JlcGx5LmdpdGh1Yi5jb20+iK8EExYKAFcWIQRmh/Cr4935Y23FPisjeNAgti7tuwUCatxBkRsUgAAAAAAEAA5tYW51MiwyLjUrMS4xMiwwLDMCGwMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQI3jQILYu7buP6AD+LbtVDxFpd7HYuTwCDjKrEWQLN0B/EO5HWUkNP36MX+8A+gLMQsFR0rU7XrEhHCs50hA/S2s9kdMFksd8iLa+6tUH

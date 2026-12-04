@@ -1,0 +1,55 @@
+Package: meshtown
+Version: 0.3.464
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 9666
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.464_arm64.deb
+Size: 5363928
+SHA256: 336f3d6430e4688c674c66fc9511f1e44ab1a7ab123dd1701ae0aa14ef62c561
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.485
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 9675
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.485_arm64.deb
+Size: 5367556
+SHA256: 589f1a11618ee73403052a5671c5988bcea191e601fafc37cd31f6d1074945dc
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.499
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 9714
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.499_arm64.deb
+Size: 5389092
+SHA256: ceda7322c1926be758c17fcf47c0b3f7778059f72ba8bb259b89a562c8877603
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.524
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 9757
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.524_arm64.deb
+Size: 5418538
+SHA256: 1a06575101725abbd05944d291cbcf3a8e081ad32ef375f9785a6303eb5b6460
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.

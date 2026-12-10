@@ -1,0 +1,8 @@
+[Flatpak Ref]
+Title=Mesh Town
+Name=io.github.mesh_town.MeshTown
+Branch=stable
+Url=https://mesh-town.github.io/meshtown-dist/linux/flatpak/repo/
+IsRuntime=false
+GPGKey=mDMEatxBkRYJKwYBBAHaRw8BAQdA/zUacHdiuyixR7tAA0u++wNUXBuRbkGXUNupsDpzoIm0OE1lc2ggVG93biA8MzQwNjYzMDI3K21lc2gtdG93bkB1c2Vycy5ub3JlcGx5LmdpdGh1Yi5jb20+iK8EExYKAFcWIQRmh/Cr4935Y23FPisjeNAgti7tuwUCatxBkRsUgAAAAAAEAA5tYW51MiwyLjUrMS4xMiwwLDMCGwMFCwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQI3jQILYu7buP6AD+LbtVDxFpd7HYuTwCDjKrEWQLN0B/EO5HWUkNP36MX+8A+gLMQsFR0rU7XrEhHCs50hA/S2s9kdMFksd8iLa+6tUH
+RuntimeRepo=https://dl.flathub.org/repo/flathub.flatpakrepo

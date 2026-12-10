@@ -1,0 +1,57 @@
+Package: meshtown
+Version: 0.3.499
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 12022
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.499_amd64.deb
+Size: 5688956
+SHA256: 00b54416044c8beb04dc44b70ca5147bb791a7afbb491867d8e6c999da66c60e
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.524
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 12084
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.524_amd64.deb
+Size: 5722454
+SHA256: 06567c14551609d640068b4d6199e415241a16d975eeb6bd508182a6b5e4e0a8
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.565
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 13148
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.565_amd64.deb
+Size: 6238326
+SHA256: f3d5775ce57e3ac4206895287ce025106ab806e58607024d52db10ade611a24f
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.582
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 13349
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.582_amd64.deb
+Size: 6330490
+SHA256: 51547c1e38a6364fac9174faf9edfc0c6fd65bdf16a5c46cf0e2e49b6699d278
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.

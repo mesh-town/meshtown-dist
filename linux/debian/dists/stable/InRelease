@@ -1,0 +1,24 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: Mesh Town
+Label: Mesh Town
+Suite: stable
+Codename: stable
+Date: Thu, 10 Dec 2026 09:21:51 GMT
+Architectures: amd64 arm64
+Components: main
+Description: Mesh Town packages
+Acquire-By-Hash: yes
+SHA256:
+ 604c5d4be43c2b8af19dc3553d5f1608d61d80b7d242c8046d9b4d8eac984c69 2015 main/binary-amd64/Packages
+ 47ffc0a8e58d499a09d6a3063245dc43fede531c4eefa1f648f3b8329094be40 572 main/binary-amd64/Packages.gz
+ 76fa19c16176f0fa5f28fc89fdd07e077d43460e3b496f59d5d0d5386372ad2e 2014 main/binary-arm64/Packages
+ c8cb6104f8edcb061fb870808feffcafe320d847e48cbe487fdb05e7c438980b 575 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRmh/Cr4935Y23FPisjeNAgti7tuwUCaxpvLwAKCRAjeNAgti7t
+u0HxAP9WLDjkqfEeFXeCx8lLckBwd+H4qQ80kAs7KDQHYeO5mwD+JKfBIs6PrqNW
+wwGMxf99Pjnuaq84ZmWVHo9JVuPv9AM=
+=eiaI
+-----END PGP SIGNATURE-----

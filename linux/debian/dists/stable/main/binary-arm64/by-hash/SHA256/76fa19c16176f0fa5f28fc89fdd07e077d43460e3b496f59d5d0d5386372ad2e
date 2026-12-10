@@ -1,0 +1,58 @@
+Package: meshtown
+Version: 0.3.524
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 9757
+Section: net
+Priority: optional
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.524_arm64.deb
+Size: 5418538
+SHA256: 1a06575101725abbd05944d291cbcf3a8e081ad32ef375f9785a6303eb5b6460
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.565
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 10777
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.565_arm64.deb
+Size: 5913672
+SHA256: 32cad7ff3e6f600c6f570d97882c3021ca07bdcfa0234c909b2eb91311d7a6e4
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.582
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 10943
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.582_arm64.deb
+Size: 6000050
+SHA256: 9137c25d2be0f1af078a354805923a5cf52fd9c5266181ed482e0402ea8d339a
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.589
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 10960
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.589_arm64.deb
+Size: 6008398
+SHA256: 5366a9e9e0946ded70753f853e8a7206a924db996fa18edf534366dac3137283
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.

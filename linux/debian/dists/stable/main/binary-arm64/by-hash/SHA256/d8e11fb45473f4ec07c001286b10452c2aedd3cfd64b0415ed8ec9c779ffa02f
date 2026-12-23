@@ -1,0 +1,59 @@
+Package: meshtown
+Version: 0.3.582
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 10943
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.582_arm64.deb
+Size: 6000050
+SHA256: 9137c25d2be0f1af078a354805923a5cf52fd9c5266181ed482e0402ea8d339a
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.589
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 10960
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.589_arm64.deb
+Size: 6008398
+SHA256: 5366a9e9e0946ded70753f853e8a7206a924db996fa18edf534366dac3137283
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.703
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 11269
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.703_arm64.deb
+Size: 6191436
+SHA256: 9492a50e9ccf8a46bed6685aa4d98b55fde13ae63c0c851501fea966c5617c3b
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.704
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 11269
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.704_arm64.deb
+Size: 6191772
+SHA256: 5d977c8a022a11a5de61089ca56d99937f89c0711f8f79b201ae911f7fb14127
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.

@@ -1,0 +1,14 @@
+Origin: Mesh Town
+Label: Mesh Town
+Suite: stable
+Codename: stable
+Date: Sat, 02 Jan 2027 08:20:47 GMT
+Architectures: amd64 arm64
+Components: main
+Description: Mesh Town packages
+Acquire-By-Hash: yes
+SHA256:
+ 7df5f5d2e59ec5e114c69c4583c2a0d8b984ee9e2aaa1254bd1802cef5939d55 2417 main/binary-amd64/Packages
+ f82e62d666200586ba339f1e55c71d63f61699eed6b75745ae2cc242cdd64847 704 main/binary-amd64/Packages.gz
+ ace89b9c5ca830aede4374e7ff7fc41f507d37e3d3c6d2b8ceca8dd0a7f415c9 2417 main/binary-arm64/Packages
+ bc408d134c01ee57f39c5ce78475930683451f261d1d881b40ee38eed563f385 706 main/binary-arm64/Packages.gz

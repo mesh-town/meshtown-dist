@@ -1,0 +1,61 @@
+Package: meshtown
+Version: 0.3.773
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 13967
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.773_amd64.deb
+Size: 6632318
+SHA256: f7fefe76442674af7fd763967eb9dd813ca51831c1582ab7850ed9f7ef0b533f
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.775
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 13961
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.775_amd64.deb
+Size: 6629850
+SHA256: 03d44421ab66802cce74e7ee7eb9ec909a5f6b524bcb93f117c28a9e76f1e769
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.777
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 13981
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.777_amd64.deb
+Size: 6636706
+SHA256: 78a540242dc8873761906c554b9a83d460f73fa8c821a17ccb3f726d6e51d8f3
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.815
+Architecture: amd64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 14268
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.815_amd64.deb
+Size: 6774324
+SHA256: 9f292369f3f1b8e5b7d17f4876588b4d90927ff19323343344a8d15e635f50f9
+Description: reach the services on your devices from anywhere
+ Mesh Town connects your computers, phones and routers into a private network.
+ Reach SSH, remote desktop or the web panel of a NAS on them from any network:
+ no port forwarding, no central server, no accounts.

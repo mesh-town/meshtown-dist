@@ -1,0 +1,63 @@
+Package: meshtown
+Version: 0.3.775
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 11432
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.775_arm64.deb
+Size: 6275912
+SHA256: 295b3a53b14575832ec5d567bdd6424ab444f85bf396544c81acbececa175ac0
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.777
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 11445
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.777_arm64.deb
+Size: 6283118
+SHA256: 5f0d7c332c5305d90a525b441ace260db7aae89b53e3dd94cb4a3a6266d1e1bf
+Description: private mesh network node
+ Mesh Town connects your devices into one private network.
+
+Package: meshtown
+Version: 0.3.815
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 11659
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.815_arm64.deb
+Size: 6409190
+SHA256: 11e6ba9a539de4143cd77accb44adcba82950d7a6aa858bb5e3c8cc877e15d78
+Description: reach the services on your devices from anywhere
+ Mesh Town connects your computers, phones and routers into a private network.
+ Reach SSH, remote desktop or the web panel of a NAS on them from any network:
+ no port forwarding, no central server, no accounts.
+
+Package: meshtown
+Version: 0.3.859
+Architecture: arm64
+Maintainer: Mesh Town <340663027+mesh-town@users.noreply.github.com>
+Installed-Size: 11794
+Section: net
+Priority: optional
+Recommends: libwebkit2gtk-4.1-0, nftables
+Homepage: https://github.com/mesh-town/meshtown-dist
+Filename: pool/main/m/meshtown/meshtown_0.3.859_arm64.deb
+Size: 6493320
+SHA256: a3690e5e0f605f6627c0995f9f20669e17923095b01ed85b631ba080d1b558b2
+Description: reach the services on your devices from anywhere
+ Mesh Town connects your computers, phones and routers into a private network.
+ Reach SSH, remote desktop or the web panel of a NAS on them from any network:
+ no port forwarding, no central server, no accounts.
